@@ -14,6 +14,6 @@
 ### User story for søgemaskinen for H1 forløb:
 * [Beskrivelse](https://github.com/Amein10/Studieteknik/wiki/User-story-for-s%C3%B8gemaskinen-for-H1-forl%C3%B8b)
 ### Case
-* Beskrivelse af Case
-* Første Sprint:
-* Andet Sprint:
+* [Beskrivelse af Case](https://github.com/Amein10/Studieteknik/wiki/Case-Beskrivelse:)
+* [Første Sprint:](https://github.com/Amein10/Studieteknik/wiki/F%C3%B8rste-Sprint)
+* [Andet Sprint:](https://github.com/Amein10/Studieteknik/wiki/Andet-Sprint:)
