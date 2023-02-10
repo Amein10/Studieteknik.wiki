@@ -1,3 +1,10 @@
 # Studieteknik
 ### [Se Målpinde:](https://github.com/Amein10/Studieteknik/wiki/M%C3%A5lpinde)
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
+* [Italics and Bold](https://github.com/Amein10/Studieteknik/wiki/Italics-and-Bold)
+* [Headers](https://github.com/Amein10/Studieteknik/wiki/Headers)
+* [Links](https://github.com/Amein10/Studieteknik/wiki/Links)
+* [Images](https://github.com/Amein10/Studieteknik/wiki/Images)
+* [Blockquotes](https://github.com/Amein10/Studieteknik/wiki/Blockquotes)
+* [Lists](https://github.com/Amein10/Studieteknik/wiki/Lists)
+* [Paragraphs](https://github.com/Amein10/Studieteknik/wiki/Paragraphs)
