@@ -9,3 +9,5 @@
 * [Lists](https://github.com/Amein10/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/Amein10/Studieteknik/wiki/Paragraphs)
 ### [My board](https://github.com/users/Amein10/projects/1)
+### Softwareudviklingsmodel
+* [Besvarelse af 3 udviklings scenarioer](https://github.com/Amein10/Studieteknik/wiki/Softwareudviklingsmodel)
